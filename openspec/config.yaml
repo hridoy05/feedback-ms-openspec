@@ -1,0 +1,39 @@
+schema: spec-driven
+skillsScope: project
+
+context: |
+  Project: a simple web app where anonymous visitors submit feedback and a single admin reviews and tracks it.
+  Stack: Next.js; PostgreSQL with Drizzle ORM. Language, hosting, styling, and test tooling are TBD.
+  Conventions: naming, folder structure, API style, and testing are TBD; use Drizzle for the database layer.
+  Follow AGENTS.md and docs/design-system/README.md as the source of truth for scope, conventions, and design.
+
+# Project context (optional)
+# Add only constraints that should guide OpenSpec artifacts and workflows.
+# Include constraints an agent cannot infer by reading the code.
+# Keep general project documentation and discoverable codebase facts out.
+# Example:
+#   context: |
+#     Designs and tasks must cover Windows, macOS, and Linux
+#     Write all artifacts in Spanish
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always state what is out of scope
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing
